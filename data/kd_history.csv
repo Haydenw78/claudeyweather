@@ -39059,3 +39059,12 @@ source_date,site,region,kd,kd_arithmetic,ocean_cells,l3_observed_fraction,l4_int
 2026-11-26,flinders,moreton,0.04674,0.0493,97,0.722,0.278,flagged,none,nrt,2026-11-28T02:32:32+00:00,2
 2026-11-26,smiths,moreton,0.0432,0.04469,98,0.633,0.367,flagged,none,nrt,2026-11-28T02:32:32+00:00,2
 2026-11-26,capemor,moreton,0.05374,0.05875,96,0.75,0.25,flagged,none,nrt,2026-11-28T02:32:32+00:00,2
+2026-11-27,seawaywall,tweed,0.03838,0.03846,50,0.0,1.0,weak_prior,land_adjacency,nrt,2026-11-29T01:05:14+00:00,2
+2026-11-27,seawaybar,tweed,0.03808,0.03817,55,0.0,1.0,weak_prior,land_adjacency,nrt,2026-11-29T01:05:14+00:00,2
+2026-11-27,ninemile,tweed,0.03575,0.03583,77,0.312,0.688,low_confidence,none,nrt,2026-11-29T01:05:14+00:00,2
+2026-11-27,fidos,tweed,0.03625,0.03632,67,0.299,0.701,low_confidence,none,nrt,2026-11-29T01:05:14+00:00,2
+2026-11-27,kingscliff,tweed,0.03669,0.03676,63,0.27,0.73,low_confidence,land_adjacency,nrt,2026-11-29T01:05:14+00:00,2
+2026-11-27,tweedbar,tweed,0.03658,0.03665,61,0.295,0.705,low_confidence,land_adjacency,nrt,2026-11-29T01:05:14+00:00,2
+2026-11-27,flinders,moreton,0.04188,0.04288,97,0.546,0.454,flagged,none,nrt,2026-11-29T01:05:14+00:00,2
+2026-11-27,smiths,moreton,0.03903,0.0397,98,0.592,0.408,flagged,none,nrt,2026-11-29T01:05:14+00:00,2
+2026-11-27,capemor,moreton,0.04562,0.04789,96,0.531,0.469,flagged,none,nrt,2026-11-29T01:05:14+00:00,2
