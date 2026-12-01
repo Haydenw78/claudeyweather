@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-11-30T01:51:30+00:00",
-  "source_date": "2026-11-28",
+  "generated_utc": "2026-12-01T09:18:40+00:00",
+  "source_date": "2026-11-29",
   "age_days": 2,
   "product": "cmems_obs-oc_glo_bgc-transp_nrt_l4-gapfree-multi-4km_P1D",
   "variable": "KD490",
@@ -9,101 +9,101 @@
     "seawaywall": {
       "label": "Seaway Wall",
       "region": "tweed",
-      "kd": 0.04968,
-      "kd_arithmetic": 0.05072,
+      "kd": 0.06012,
+      "kd_arithmetic": 0.06126,
       "ocean_cells": 50,
       "caveat": "land_adjacency",
-      "l3_observed_fraction": 0.76,
-      "l4_interpolated_fraction": 0.24,
-      "confidence": "ok"
+      "l3_observed_fraction": 0.3,
+      "l4_interpolated_fraction": 0.7,
+      "confidence": "low_confidence"
     },
     "seawaybar": {
       "label": "Seaway Bar",
       "region": "tweed",
-      "kd": 0.04864,
-      "kd_arithmetic": 0.04969,
+      "kd": 0.05865,
+      "kd_arithmetic": 0.05986,
       "ocean_cells": 55,
       "caveat": "land_adjacency",
-      "l3_observed_fraction": 0.727,
-      "l4_interpolated_fraction": 0.273,
-      "confidence": "flagged"
+      "l3_observed_fraction": 0.291,
+      "l4_interpolated_fraction": 0.709,
+      "confidence": "low_confidence"
     },
     "ninemile": {
       "label": "Nine Mile",
       "region": "tweed",
-      "kd": 0.03743,
-      "kd_arithmetic": 0.03762,
+      "kd": 0.04528,
+      "kd_arithmetic": 0.04604,
       "ocean_cells": 77,
       "caveat": "none",
-      "l3_observed_fraction": 0.156,
-      "l4_interpolated_fraction": 0.844,
-      "confidence": "weak_prior"
+      "l3_observed_fraction": 0.39,
+      "l4_interpolated_fraction": 0.61,
+      "confidence": "low_confidence"
     },
     "fidos": {
       "label": "Fidos",
       "region": "tweed",
-      "kd": 0.03828,
-      "kd_arithmetic": 0.03849,
+      "kd": 0.04715,
+      "kd_arithmetic": 0.04791,
       "ocean_cells": 67,
       "caveat": "none",
-      "l3_observed_fraction": 0.194,
-      "l4_interpolated_fraction": 0.806,
-      "confidence": "weak_prior"
+      "l3_observed_fraction": 0.463,
+      "l4_interpolated_fraction": 0.537,
+      "confidence": "low_confidence"
     },
     "kingscliff": {
       "label": "Kingscliff",
       "region": "tweed",
-      "kd": 0.03767,
-      "kd_arithmetic": 0.0378,
+      "kd": 0.04637,
+      "kd_arithmetic": 0.04698,
       "ocean_cells": 63,
       "caveat": "land_adjacency",
-      "l3_observed_fraction": 0.19,
-      "l4_interpolated_fraction": 0.81,
-      "confidence": "weak_prior"
+      "l3_observed_fraction": 0.429,
+      "l4_interpolated_fraction": 0.571,
+      "confidence": "low_confidence"
     },
     "tweedbar": {
       "label": "Tweed Bar",
       "region": "tweed",
-      "kd": 0.03949,
-      "kd_arithmetic": 0.03978,
+      "kd": 0.04912,
+      "kd_arithmetic": 0.04992,
       "ocean_cells": 61,
       "caveat": "land_adjacency",
-      "l3_observed_fraction": 0.262,
-      "l4_interpolated_fraction": 0.738,
-      "confidence": "low_confidence"
+      "l3_observed_fraction": 0.541,
+      "l4_interpolated_fraction": 0.459,
+      "confidence": "flagged"
     },
     "flinders": {
       "label": "Flinders Reef",
       "region": "moreton",
-      "kd": 0.04216,
-      "kd_arithmetic": 0.04293,
+      "kd": 0.04212,
+      "kd_arithmetic": 0.04291,
       "ocean_cells": 97,
       "caveat": "none",
-      "l3_observed_fraction": 0.825,
-      "l4_interpolated_fraction": 0.175,
-      "confidence": "ok"
+      "l3_observed_fraction": 0.0,
+      "l4_interpolated_fraction": 1.0,
+      "confidence": "weak_prior"
     },
     "smiths": {
       "label": "Smiths Rock",
       "region": "moreton",
-      "kd": 0.04013,
-      "kd_arithmetic": 0.04067,
+      "kd": 0.0401,
+      "kd_arithmetic": 0.04064,
       "ocean_cells": 98,
       "caveat": "none",
-      "l3_observed_fraction": 0.786,
-      "l4_interpolated_fraction": 0.214,
-      "confidence": "ok"
+      "l3_observed_fraction": 0.0,
+      "l4_interpolated_fraction": 1.0,
+      "confidence": "weak_prior"
     },
     "capemor": {
       "label": "Cape Moreton",
       "region": "moreton",
-      "kd": 0.04652,
-      "kd_arithmetic": 0.04861,
+      "kd": 0.04659,
+      "kd_arithmetic": 0.04871,
       "ocean_cells": 96,
       "caveat": "none",
-      "l3_observed_fraction": 0.792,
-      "l4_interpolated_fraction": 0.208,
-      "confidence": "ok"
+      "l3_observed_fraction": 0.0,
+      "l4_interpolated_fraction": 1.0,
+      "confidence": "weak_prior"
     }
   }
 }
